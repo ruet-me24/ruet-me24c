@@ -159,7 +159,7 @@
     }
 
     .card-college {
-      font-family: 'Halvetica', sans-serif;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
       font-size: 0.82rem;
       color: var(--text);
       letter-spacing: 0.06em;
@@ -806,6 +806,30 @@
         font-size: 1.1rem;
       }
     }
+
+    /* ── REFINEMENTS ── */
+    .section-subtitle { line-height: 1.8; text-wrap: balance; }
+    .card-name { text-wrap: balance; }
+    .card-college { line-height: 1.5; opacity: 0.72; font-weight: 400; letter-spacing: 0.02em; }
+    .card:hover { border-color: rgba(48,67,88,0.35); }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .search-box input::placeholder, .search-clear, .no-results, .day-empty { color: #756D58; }
+    .address-section a { color: #D9CFC2; }
+    .address-section a.footer-contact-link { color: var(--bg); opacity: 0.65; }
+    .footer-bottom { opacity: 0.6; }
+    /* solid backgrounds so the pinned day column stays readable while scrolling */
+    tr.is-today-row td.day-col { background: linear-gradient(rgba(48,67,88,0.09), rgba(48,67,88,0.09)), var(--bg); }
+    .timetable-wrap { box-shadow: var(--card-shadow); }
+    @media (max-width: 600px) {
+      .site-header { padding-top: 28px; }
+      .site-header img { max-height: 140px; max-width: 100%; }
+      .card { padding: 34px 12px 20px; }
+      .card-socials { gap: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
   </style>
 </head>
 <body>
@@ -817,7 +841,7 @@
 
   <!-- ── SECTION TITLE ── -->
   <div class="section-title-wrap">
-    <p class="section-subtitle">Department of Mechanical Engineering . RUET . 2024 Series . Section C</p>
+    <p class="section-subtitle">Department of Mechanical Engineering, RUET<br />2024 Series, Section C</p>
   </div>
 
   <!-- ── TABS ── -->
@@ -835,8 +859,8 @@
       <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
         <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
       </svg>
-      <input type="text" id="searchInput" placeholder="Search by name or ID…" autocomplete="off" spellcheck="false" />
-      <button class="search-clear" id="searchClear" title="Clear search">✕</button>
+      <input type="text" id="searchInput" aria-label="Search by name or ID" placeholder="Search by name or ID…" autocomplete="off" spellcheck="false" />
+      <button class="search-clear" id="searchClear" title="Clear search" aria-label="Clear search">✕</button>
     </div>
   </div>
   <div class="search-count" id="searchCount"></div>
@@ -849,7 +873,7 @@
       <!-- 2402121 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402121.jpg"
+          <img loading="lazy" decoding="async" src="2402121.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="S. M. Naeem">
         </div>
@@ -858,13 +882,13 @@
         <div class="card-college">St. Joseph's School and College, Natore</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1DYtPD99Yt/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801722675664" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:naeemsheikh331426@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -872,7 +896,7 @@
       <!-- 2402122 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402122.jpg"
+          <img loading="lazy" decoding="async" src="2402122.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Shahriar Azim">
         </div>
@@ -881,13 +905,13 @@
         <div class="card-college">Dinajpur Government College, Dinajpur</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1F95fwT4bi/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801956282666" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:azimshahriar104@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -895,7 +919,7 @@
       <!-- 2402123 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402123.jpg"
+          <img loading="lazy" decoding="async" src="2402123.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md Mostafa Mursheed Sarker Rumi">
         </div>
@@ -904,13 +928,13 @@
         <div class="card-college">Lions School & College, Rangpur</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/mustafamursheedsarker" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801981221162" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mustafamursheed242@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -918,7 +942,7 @@
       <!-- 2402124 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402124.jpg"
+          <img loading="lazy" decoding="async" src="2402124.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Israk Mustakim Islam">
         </div>
@@ -927,13 +951,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/israk.im" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801822967001" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:israk.me.ruet@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -941,7 +965,7 @@
       <!-- 2402125 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402125.jpg"
+          <img loading="lazy" decoding="async" src="2402125.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md Soyaif Sarker Siam">
         </div>
@@ -950,13 +974,13 @@
         <div class="card-college">Govt. Shah Sultan College, Bogura</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1Cr921fiW8/?mibextid=wwXIfr" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801303478800" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:sssiam0427@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -964,7 +988,7 @@
       <!-- 2402126 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402126.jpg"
+          <img loading="lazy" decoding="async" src="2402126.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Tanvir Hossain">
         </div>
@@ -973,13 +997,13 @@
         <div class="card-college">Government Science College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/ro.b.in.57402" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801738462722" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:2402126@student.ruet.ac.bd" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -987,7 +1011,7 @@
       <!-- 2402127 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402127.jpg"
+          <img loading="lazy" decoding="async" src="2402127.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Arup Ratan Gharami">
         </div>
@@ -996,13 +1020,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1k7XYWaarA/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801816795134" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:gharamiarup03@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1010,7 +1034,7 @@
       <!-- 2402128 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402128.jpg"
+          <img loading="lazy" decoding="async" src="2402128.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Sabit Rahman">
         </div>
@@ -1019,13 +1043,13 @@
         <div class="card-college">Govt. Michael Madhusudan College, Jashore</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1AVPwBMo7m/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801975725115" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:rsabit782@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1033,7 +1057,7 @@
       <!-- 2402129 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402129.jpg"
+          <img loading="lazy" decoding="async" src="2402129.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Rafiul Islam Sharup">
         </div>
@@ -1042,13 +1066,13 @@
         <div class="card-college">Savar Cantonment Public School And College, Savar, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1EDPLEcuf1/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801621819007" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:sharuprafiul@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1056,7 +1080,7 @@
       <!-- 2402130 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402130.jpg"
+          <img loading="lazy" decoding="async" src="2402130.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Wahidur Rahman Mahi">
         </div>
@@ -1065,13 +1089,13 @@
         <div class="card-college">Rajshahi Shahid Buddhijibi College, Rajshahi</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1KcsGVkA5u/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801320772319" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:wrmahi1@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1079,7 +1103,7 @@
       <!-- 2402131 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402131.jpg"
+          <img loading="lazy" decoding="async" src="2402131.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Monmohan Barua">
         </div>
@@ -1088,13 +1112,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/monmohan.barua.2025" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801909899449" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mohanruet2025@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1102,7 +1126,7 @@
       <!-- 2402132 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402132.jpg"
+          <img loading="lazy" decoding="async" src="2402132.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Rohit Dutta">
         </div>
@@ -1111,13 +1135,13 @@
         <div class="card-college">Govt. Sundarban Adarsha College, Khulna</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1HkzAEZXey/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801859169019" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:rd.rohitdutta04@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1125,7 +1149,7 @@
       <!-- 2402133 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402133.jpg"
+          <img loading="lazy" decoding="async" src="2402133.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Oyshi Chakrovortty">
         </div>
@@ -1134,13 +1158,13 @@
         <div class="card-college">Holy Cross College, Dhaka</div>
         <div class="card-socials">
           <a href="https://m.me/rosa.alba.l" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801987836561" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:oyshichakrovortty@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1148,7 +1172,7 @@
       <!-- 2402134 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402134.jpg"
+          <img loading="lazy" decoding="async" src="2402134.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Syed Afridi Hassan">
         </div>
@@ -1157,13 +1181,13 @@
         <div class="card-college">Dhaka City College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1BDt72igbf/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801888380013" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:syedafridi2004@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1171,7 +1195,7 @@
       <!-- 2402135 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402135.jpg"
+          <img loading="lazy" decoding="async" src="2402135.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Raian Haque">
         </div>
@@ -1180,13 +1204,13 @@
         <div class="card-college">Parbatipur Adarsha Degree College, Dinajpur</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1GvWFQntN5/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801328634353" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:raianruet24me@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1194,7 +1218,7 @@
       <!-- 2402136 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402136.jpg"
+          <img loading="lazy" decoding="async" src="2402136.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Mashruk Hasnine">
         </div>
@@ -1203,13 +1227,13 @@
         <div class="card-college">Khulna Public College</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/18d7mkNp28/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801757744284" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mashrukhasnine10@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1217,7 +1241,7 @@
       <!-- 2402137 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402137.jpg"
+          <img loading="lazy" decoding="async" src="2402137.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Akib Al Hasan">
         </div>
@@ -1226,13 +1250,13 @@
         <div class="card-college">Birshreshtho Noor Mohammad Public College, Peelkhana, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1KWxkatQ9m/?mibextid=wwXIfr" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801985331936" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:akibalhasan010@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1240,7 +1264,7 @@
       <!-- 2402138 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402138.jpg"
+          <img loading="lazy" decoding="async" src="2402138.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Oishick Mazumder">
         </div>
@@ -1249,13 +1273,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/18aRh2kZUa/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801752037127" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:oishickmazumder@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1263,7 +1287,7 @@
       <!-- 2402139 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402139.jpg"
+          <img loading="lazy" decoding="async" src="2402139.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Kayes Ibna Ali">
         </div>
@@ -1272,13 +1296,13 @@
         <div class="card-college">Government Science College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/profile.php?id=61581686356923" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801795199474" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:kayes.dsblsc@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1286,7 +1310,7 @@
       <!-- 2402140 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402140.jpg"
+          <img loading="lazy" decoding="async" src="2402140.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Raida Tahsin">
         </div>
@@ -1295,13 +1319,13 @@
         <div class="card-college">Muminunnisa Govt. Mohila College, Mymensingh</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1G22UGjn8R/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801764317160" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:raidatahsin34@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1309,7 +1333,7 @@
       <!-- 2402141 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402141.jpg"
+          <img loading="lazy" decoding="async" src="2402141.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Tahsin Ahmed Chowdhury">
         </div>
@@ -1318,13 +1342,13 @@
         <div class="card-college">Dr Mahbubur Rahman Mollah College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/18gY2V4b2y/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801613506327" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:tahsinchowdhury73@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1332,7 +1356,7 @@
       <!-- 2402142 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402142.jpg"
+          <img loading="lazy" decoding="async" src="2402142.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Rakib Hossain">
         </div>
@@ -1341,13 +1365,13 @@
         <div class="card-college">Bogura Cantonment Public School and College, Bogura</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1B6m1cDaPe/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801717537504" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:rakibhossain77200@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1355,7 +1379,7 @@
       <!-- 2402143 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402143.jpg"
+          <img loading="lazy" decoding="async" src="2402143.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Fahad Foysal Mondol">
         </div>
@@ -1364,13 +1388,13 @@
         <div class="card-college">Sirajganj Govt. College, Sirajganj</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/dm.fahad.12" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801409830263" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:fahad.foysal08377@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1378,7 +1402,7 @@
       <!-- 2402144 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402144.jpg"
+          <img loading="lazy" decoding="async" src="2402144.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Ahsanul Hoque Ratul">
         </div>
@@ -1387,13 +1411,13 @@
         <div class="card-college">BPATC School and College, Savar, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1DEFjeFDHL/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801642471316" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:ratulahsanul36@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1401,7 +1425,7 @@
       <!-- 2402145 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402145.jpg"
+          <img loading="lazy" decoding="async" src="2402145.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Mst. Lubna Akter Mim">
         </div>
@@ -1410,13 +1434,13 @@
         <div class="card-college">New Govt. Degree College, Rajshahi</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1CzEhE4Fw5/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801339478150" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:lubnaaktermim228@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1424,7 +1448,7 @@
       <!-- 2402146 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402146.jpg"
+          <img loading="lazy" decoding="async" src="2402146.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Sharif Ullah">
         </div>
@@ -1433,13 +1457,13 @@
         <div class="card-college">Chittagong College, Chattogram</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/sharif.ullah.sifat" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801837207627" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:sharifullahsifat137@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1447,7 +1471,7 @@
       <!-- 2402147 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402147.jpg"
+          <img loading="lazy" decoding="async" src="2402147.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md Ali Muntarin">
         </div>
@@ -1456,13 +1480,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1NK7g2SLz7/?mibextid=wwXIfr" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801877377682" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:muntarin25@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1470,7 +1494,7 @@
       <!-- 2402148 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402148.jpg"
+          <img loading="lazy" decoding="async" src="2402148.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Mst. Shirin Mahmuda Meherin">
         </div>
@@ -1479,13 +1503,13 @@
         <div class="card-college">Rajshahi Government City College, Rajshahi</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/abdullahal.mezba" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801782714319" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:masudkabir197070@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1493,7 +1517,7 @@
       <!-- 2402149 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402149.jpg"
+          <img loading="lazy" decoding="async" src="2402149.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Julfikar Mahmud">
         </div>
@@ -1502,13 +1526,13 @@
         <div class="card-college">Kushtia Government College, Kushtia</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/18fuS3NCwn/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801747633598" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:julfikarmahmud6@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1516,7 +1540,7 @@
       <!-- 2402150 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402150.jpg"
+          <img loading="lazy" decoding="async" src="2402150.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Mahia Muntaha">
         </div>
@@ -1525,13 +1549,13 @@
         <div class="card-college">Muminunnisa Govt. Women's College, Mymensingh</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1Hkzecq8WR/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801712887788" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mahiamuntaha24@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1539,7 +1563,7 @@
       <!-- 2402151 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402151.jpg"
+          <img loading="lazy" decoding="async" src="2402151.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Salman Ahmmed">
         </div>
@@ -1548,13 +1572,13 @@
         <div class="card-college">Dhaka Imperial College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1BMDgvcwaM/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801516542540" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:salmanahmmed017@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1562,7 +1586,7 @@
       <!-- 2402152 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402152.jpg"
+          <img loading="lazy" decoding="async" src="2402152.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Abdullah Al-Nahian Rusho">
         </div>
@@ -1571,13 +1595,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1CpPPuWwQK/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801533888911" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:nahianrusho@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1585,7 +1609,7 @@
       <!-- 2402153 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402153.jpg"
+          <img loading="lazy" decoding="async" src="2402153.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Sabiha Binte Mostafa">
         </div>
@@ -1594,13 +1618,13 @@
         <div class="card-college">Hazaribagh Govt. College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1B3AdPnEpU/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801531487209" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:sabihanium@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1608,7 +1632,7 @@
       <!-- 2402154 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402154.jpg"
+          <img loading="lazy" decoding="async" src="2402154.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md Afeef Al Adil">
         </div>
@@ -1617,13 +1641,13 @@
         <div class="card-college">The Millennium Stars School And College, Rangpur Cantonment</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1Gb3vuf75N/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801316408443" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:afeef.ruet@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1631,7 +1655,7 @@
       <!-- 2402155 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402155.jpg"
+          <img loading="lazy" decoding="async" src="2402155.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md Nafiz Ahmed Khan">
         </div>
@@ -1640,13 +1664,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/nafiz.ahmed.khan.950883" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801944746960" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:nafizahmedkhan420@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1654,7 +1678,7 @@
       <!-- 2402156 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402156.jpg"
+          <img loading="lazy" decoding="async" src="2402156.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Ripon Islam">
         </div>
@@ -1663,13 +1687,13 @@
         <div class="card-college">Nilphamari Government College, Nilphamari</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/profile.php?id=100072608064573" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801308122050" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:acripon8922@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1677,7 +1701,7 @@
       <!-- 2402157 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402157.jpg"
+          <img loading="lazy" decoding="async" src="2402157.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Hossain Md Muhimenul Islam">
         </div>
@@ -1686,13 +1710,13 @@
         <div class="card-college">Cant. Public School and College, Parbatipur, Dinajpur</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/m.muhimenul.islam.hredoy" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801845248397" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:muhymenulhredoy@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1700,7 +1724,7 @@
       <!-- 2402158 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402158.jpg"
+          <img loading="lazy" decoding="async" src="2402158.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Wasif Alahi">
         </div>
@@ -1709,13 +1733,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/wasif.arko.2024" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801707336361" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:wasif113arko@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1723,7 +1747,7 @@
       <!-- 2402159 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402159.jpg"
+          <img loading="lazy" decoding="async" src="2402159.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Shafayet Hossain">
         </div>
@@ -1732,13 +1756,13 @@
         <div class="card-college">New Govt. Degree College, Rajshahi</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/183KYuLxxU/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801764722079" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mdshafayethossain799@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1746,7 +1770,7 @@
       <!-- 2402160 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402160.jpg"
+          <img loading="lazy" decoding="async" src="2402160.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Shihabur Rahman Siam">
         </div>
@@ -1755,13 +1779,13 @@
         <div class="card-college">Govt. Shah Sultan College, Bogura</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/profile.php?id=61583798106849" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801334963241" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:skbogura25@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1769,7 +1793,7 @@
       <!-- 2402161 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402161.jpg"
+          <img loading="lazy" decoding="async" src="2402161.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Jawad Ihram">
         </div>
@@ -1778,13 +1802,13 @@
         <div class="card-college">Dhaka Residential Model College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1Qj1Br48ct/?mibextid=wwXIfr" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801976835633" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:ihram.jawad@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1792,7 +1816,7 @@
       <!-- 2402162 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402162.jpg"
+          <img loading="lazy" decoding="async" src="2402162.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Maruf Munawar">
         </div>
@@ -1801,13 +1825,13 @@
         <div class="card-college">Cantonment College Jashore</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1Domd4ZZqb/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801912078013" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:marufmunawarjsr@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1815,7 +1839,7 @@
       <!-- 2402163 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402163.jpg"
+          <img loading="lazy" decoding="async" src="2402163.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Ankan Sannamat">
         </div>
@@ -1824,13 +1848,13 @@
         <div class="card-college">Govt. Sayed Hatem Ali College, Barishal</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1L2maCsSuj/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801968586031" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:ankansannamat26@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1838,7 +1862,7 @@
       <!-- 2402164 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402164.jpg"
+          <img loading="lazy" decoding="async" src="2402164.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Mobinul Islam">
         </div>
@@ -1847,13 +1871,13 @@
         <div class="card-college">Rajuk Uttara Model College, Uttara, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/mobinul.islam.271841/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801622800083" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mobinul3586@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1861,7 +1885,7 @@
       <!-- 2402165 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402165.jpg"
+          <img loading="lazy" decoding="async" src="2402165.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Sushmoy Chakraborty Mugdha">
         </div>
@@ -1870,13 +1894,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1HVDBcQjf6/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801629949955" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:scmugdha117@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1884,7 +1908,7 @@
       <!-- 2402166 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402166.jpg"
+          <img loading="lazy" decoding="async" src="2402166.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Utswa Chandra Roy">
         </div>
@@ -1893,13 +1917,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1BQCikFvuc/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801716008202" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:utswaroy57@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1907,7 +1931,7 @@
       <!-- 2402167 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402167.jpg"
+          <img loading="lazy" decoding="async" src="2402167.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Amin Uddin Shimul">
         </div>
@@ -1916,13 +1940,13 @@
         <div class="card-college">Adamjee Cantonment College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1E4DDaTyS5/?mibextid=wwXIfr" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801884244566" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:aminuddinshimul@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1930,7 +1954,7 @@
       <!-- 2402168 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402168.jpg"
+          <img loading="lazy" decoding="async" src="2402168.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Sohag Rana">
         </div>
@@ -1939,13 +1963,13 @@
         <div class="card-college">Pirganj Govt College, Thakurgaon</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1J8McVHJQE/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801792789010" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mdsohagrana99887765@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1953,7 +1977,7 @@
       <!-- 2402169 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402169.jpg"
+          <img loading="lazy" decoding="async" src="2402169.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Barsan Dey">
         </div>
@@ -1962,13 +1986,13 @@
         <div class="card-college">St. Joseph Higher Secondary School, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/barsan.dey.705078" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801747380208" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:smarandey@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1976,7 +2000,7 @@
       <!-- 2402170 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402170.jpg"
+          <img loading="lazy" decoding="async" src="2402170.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Mimtazul Mostafa">
         </div>
@@ -1985,13 +2009,13 @@
         <div class="card-college">Hajera Taju Degree College (HTDC), Chattogram</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/md.mimtazul/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801839780801" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mimtazmostafa@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -1999,7 +2023,7 @@
       <!-- 2402171 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402171.jpg"
+          <img loading="lazy" decoding="async" src="2402171.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md Muhibur Rahman">
         </div>
@@ -2008,13 +2032,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1Ht9uFpuge/?mibextid=wwXIfr" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801710304603" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mdmuhiburrahmanraihan123@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2022,7 +2046,7 @@
       <!-- 2402172 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402172.jpg"
+          <img loading="lazy" decoding="async" src="2402172.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Mehrab Hasan Hamja">
         </div>
@@ -2031,13 +2055,13 @@
         <div class="card-college">New Govt. Degree College, Rajshahi</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/mehrab.hamja" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801866601946" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:mehrabhasan5342@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2045,7 +2069,7 @@
       <!-- 2402173 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402173.jpg"
+          <img loading="lazy" decoding="async" src="2402173.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Sadman Sadik Sifat">
         </div>
@@ -2054,13 +2078,13 @@
         <div class="card-college">Naogaon Govt. College, Naogaon</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/sadman.sadik.sifat" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801315408031" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:sadmansifat07@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2068,7 +2092,7 @@
       <!-- 2402174 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402174.jpg"
+          <img loading="lazy" decoding="async" src="2402174.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Md. Jarif Intiser Soudho">
         </div>
@@ -2077,13 +2101,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/profile.php?id=100090606352703" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801570221350" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:jarifintiser@outlook.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2091,7 +2115,7 @@
       <!-- 2402175 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402175.jpg"
+          <img loading="lazy" decoding="async" src="2402175.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Tohfa Tabassoom Tihi">
         </div>
@@ -2100,13 +2124,13 @@
         <div class="card-college">Saidpur Govt. College, Saidpur, Nilphamari</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/1Cj4oXro1e/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801728617884" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:tohfatabassumtihi@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2114,7 +2138,7 @@
       <!-- 2402176 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402176.jpg"
+          <img loading="lazy" decoding="async" src="2402176.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Mahedi Hasan Rabbi">
         </div>
@@ -2123,13 +2147,13 @@
         <div class="card-college">Birshreshtho Noor Mohammad Public College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/share/18frid27W9/" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801784763615" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:rabbymahedi6@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2137,7 +2161,7 @@
       <!-- 2402177 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402177.jpg"
+          <img loading="lazy" decoding="async" src="2402177.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Shafayet Hossan">
         </div>
@@ -2146,13 +2170,13 @@
         <div class="card-college">Jashore Govt. City College, Jashore</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/shafayet.hossen.522" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801723951076" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:shafayethossan9@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2160,7 +2184,7 @@
       <!-- 2402178 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402178.jpg"
+          <img loading="lazy" decoding="async" src="2402178.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Rahul Sarker Soumya">
         </div>
@@ -2169,13 +2193,13 @@
         <div class="card-college">Government Debendra College, Manikganj</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/soumya.sarker.831617" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801602594723" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:soumyasarker21@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2183,7 +2207,7 @@
       <!-- 2402179 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402179.jpg"
+          <img loading="lazy" decoding="async" src="2402179.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Tausif Faiaz Shadib">
         </div>
@@ -2192,13 +2216,13 @@
         <div class="card-college">Dhaka Residential Model College</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/tausiffaiaz.shadib" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801782218150" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:tausifshadib@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2206,7 +2230,7 @@
       <!-- 2402180 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402180.jpg"
+          <img loading="lazy" decoding="async" src="2402180.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Utsab Bin Ali">
         </div>
@@ -2215,13 +2239,13 @@
         <div class="card-college">Brahmanbaria Govt. College, Brahmanbaria</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/utsabbin1233" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801799875604" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:utsaabbinali@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
@@ -2229,7 +2253,7 @@
       <!-- 2402181 -->
       <div class="card">
         <div class="card-photo-wrap">
-          <img src="2402181.jpg"
+          <img loading="lazy" decoding="async" src="2402181.jpg"
                onerror="this.onerror=null; this.src='alternative_photo.png';"
                alt="Lairang Tripura">
         </div>
@@ -2238,13 +2262,13 @@
         <div class="card-college">Notre Dame College, Dhaka</div>
         <div class="card-socials">
           <a href="https://www.facebook.com/tripuraLairang" target="_blank" rel="noopener" title="Facebook">
-            <img src="facebook.png" alt="Facebook">
+            <img loading="lazy" decoding="async" src="facebook.png" alt="Facebook">
           </a>
           <a href="https://wa.me/8801921332677" target="_blank" rel="noopener" title="WhatsApp">
-            <img src="whatsapp.png" alt="WhatsApp">
+            <img loading="lazy" decoding="async" src="whatsapp.png" alt="WhatsApp">
           </a>
           <a href="mailto:tripuralairang@gmail.com" target="_blank" rel="noopener" title="Email">
-            <img src="email.png" alt="Email">
+            <img loading="lazy" decoding="async" src="email.png" alt="Email">
           </a>
         </div>
       </div>
